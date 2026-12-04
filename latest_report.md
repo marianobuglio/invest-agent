@@ -1,5 +1,5 @@
-# Señales — 2026-11-27
+# Señales — 2026-12-04
 
 Pensado para revisión mensual con horizonte de ~1 año, no para trading de corto plazo. No es recomendación de inversión.
 
-- **NVDA** (Nvidia): la tendencia de fondo pasó a bajista. Precio actual: $150.49.
+- **TSLA** (Tesla): la tendencia de fondo pasó a alcista. Precio actual: $411.61.
